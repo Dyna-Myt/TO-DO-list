@@ -91,6 +91,15 @@ The API server also serves the built frontend at **http://127.0.0.1:3001**.
 
 In production the server binds to `0.0.0.0` so a hosting platform can reach it. Set `HOST` to override the bind address, and `PORT` if the platform assigns a port.
 
+## Windows installer (local-only)
+
+Download `Taskflow-Setup.exe` from [GitHub Releases](https://github.com/Dyna-Myt/TO-DO-list/releases) and double-click it. It installs a private, fully local copy of Taskflow with a bundled Node.js runtime — no Node, npm, or Git needed.
+
+- Installs to `%LOCALAPPDATA%\Taskflow` with a Desktop shortcut and Start menu entries.
+- Data is saved to `%LOCALAPPDATA%\Taskflow\data\taskflow.db` on that computer; nothing is uploaded.
+- Uninstalling keeps the `data` folder so reinstalling does not lose tasks.
+- To rebuild the installer from source, see [installer/README.md](installer/README.md).
+
 ## Deploy
 
 Taskflow needs a Node process and a persistent disk for the SQLite database, so static hosts such as GitHub Pages, Netlify, and Vercel are not a fit. The repo includes a `Dockerfile` and a `railway.json` for container-based hosts.

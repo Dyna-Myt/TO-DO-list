@@ -14,3 +14,7 @@ data/**
 .DS_Store
 Thumbs.db
 npm-debug.log*
+
+# Built Windows installer output (distributed via GitHub Releases)
+installer/build/
+installer/Taskflow-Setup.exe
